@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_logo
+drawable ic_splash
+id action_splashFragment_to_onboardingFragment
+id main
+id nav_graph
+id nav_host_fragment
+id onboardingFragment
+id splashFragment
+layout activity_main
+layout fragment_onboarding
+layout fragment_splash
+mipmap ic_launcher
+mipmap ic_launcher_round
+navigation nav_graph
+string app_name
+string hello_blank_fragment
+style Base.Theme.OZINSHE
+style Theme.OZINSHE
+xml backup_rules
+xml data_extraction_rules
