@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.emsiteam.ozinshe.app-mergeDebugResources-49:/values-v23/values-v23.xml",
+            "outputFile": "com.emsiteam.ozinshe.app-mergeDebugResources-51:/values-v23/values-v23.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Admin\\.gradle\\caches\\8.10.2\\transforms\\9a9ab3d7acc844b0c144a59fe3e3448a\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",

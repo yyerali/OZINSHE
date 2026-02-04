@@ -491,6 +491,7 @@ attr customPixelDimension
 attr customReference
 attr customStringValue
 attr damping
+attr dampingRatio
 attr data
 attr dataPattern
 attr dayInvalidStyle
@@ -521,6 +522,15 @@ attr dividerThickness
 attr dividerVertical
 attr dockedToolbarStyle
 attr dockedToolbarVibrantStyle
+attr dotsClickable
+attr dotsColor
+attr dotsCornerRadius
+attr dotsElevation
+attr dotsSize
+attr dotsSpacing
+attr dotsStrokeColor
+attr dotsStrokeWidth
+attr dotsWidthFactor
 attr dragDirection
 attr dragScale
 attr dragThreshold
@@ -1119,6 +1129,7 @@ attr pressedTranslationZ
 attr primaryActivityName
 attr progressBarPadding
 attr progressBarStyle
+attr progressMode
 attr quantizeMotionInterpolator
 attr quantizeMotionPhase
 attr quantizeMotionSteps
@@ -1162,6 +1173,7 @@ attr secondaryActivityName
 attr seekBarStyle
 attr selectableItemBackground
 attr selectableItemBackgroundBorderless
+attr selectedDotColor
 attr selectionRequired
 attr selectorSize
 attr setsTag
@@ -1561,7 +1573,9 @@ color background_floating_material_dark
 color background_floating_material_light
 color background_material_dark
 color background_material_light
+color bg_light
 color black
+color blue
 color bright_foreground_disabled_material_dark
 color bright_foreground_disabled_material_light
 color bright_foreground_inverse_material_dark
@@ -1576,6 +1590,12 @@ color cardview_dark_background
 color cardview_light_background
 color cardview_shadow_end_color
 color cardview_shadow_start_color
+color day_accent
+color day_on_primary
+color day_primary
+color day_primary_variant
+color day_surface
+color day_text
 color design_bottom_navigation_shadow_color
 color design_box_stroke_color
 color design_dark_default_color_background
@@ -1622,6 +1642,18 @@ color error_color_material_dark
 color error_color_material_light
 color foreground_material_dark
 color foreground_material_light
+color fui_transparent
+color green
+color grey_100
+color grey_200
+color grey_300
+color grey_400
+color grey_50
+color grey_500
+color grey_600
+color grey_700
+color grey_800
+color grey_900
 color highlighted_text_material_dark
 color highlighted_text_material_light
 color m3_appbar_overlay_color
@@ -2449,8 +2481,25 @@ color mtrl_textinput_disabled_color
 color mtrl_textinput_filled_box_default_background_color
 color mtrl_textinput_focused_box_stroke_color
 color mtrl_textinput_hovered_box_stroke_color
+color night_accent
+color night_on_primary
+color night_primary
+color night_primary_variant
+color night_surface
+color night_text
 color notification_action_color_filter
 color notification_icon_bg_color
+color primary_100
+color primary_200
+color primary_300
+color primary_400
+color primary_50
+color primary_500
+color primary_600
+color primary_700
+color primary_800
+color primary_900
+color primary_btn
 color primary_dark_material_dark
 color primary_dark_material_light
 color primary_material_dark
@@ -2459,6 +2508,10 @@ color primary_text_default_material_dark
 color primary_text_default_material_light
 color primary_text_disabled_material_dark
 color primary_text_disabled_material_light
+color purple_200
+color purple_500
+color purple_700
+color red
 color ripple_material_dark
 color ripple_material_light
 color secondary_text_default_material_dark
@@ -2471,9 +2524,15 @@ color switch_thumb_material_dark
 color switch_thumb_material_light
 color switch_thumb_normal_material_dark
 color switch_thumb_normal_material_light
+color teal_200
+color teal_700
+color text_primary
+color text_secondary
 color tooltip_background_dark
 color tooltip_background_light
 color white
+color yellow
+color yellow_primary
 dimen abc_action_bar_content_inset_material
 dimen abc_action_bar_content_inset_with_nav
 dimen abc_action_bar_default_height_material
@@ -3587,6 +3646,8 @@ drawable abc_textfield_search_material
 drawable abc_vector_test
 drawable avd_hide_password
 drawable avd_show_password
+drawable backgorund_button_8dp_circle
+drawable background_button_12dp_circle
 drawable btn_checkbox_checked_mtrl
 drawable btn_checkbox_checked_to_unchecked_mtrl_animation
 drawable btn_checkbox_unchecked_mtrl
@@ -3600,6 +3661,7 @@ drawable design_ic_visibility
 drawable design_ic_visibility_off
 drawable design_password_eye
 drawable design_snackbar_background
+drawable dot_background
 drawable ic_arrow_back_black_24
 drawable ic_call_answer
 drawable ic_call_answer_low
@@ -3624,7 +3686,11 @@ drawable ic_mtrl_chip_checked_black
 drawable ic_mtrl_chip_checked_circle
 drawable ic_mtrl_chip_close_circle
 drawable ic_search_black_24
+drawable ic_shadow_onboarding
 drawable ic_splash
+drawable image_onboarding_1
+drawable image_onboarding_2
+drawable image_onboarding_3
 drawable m3_avd_hide_password
 drawable m3_avd_show_password
 drawable m3_bottom_sheet_drag_handle
@@ -3698,9 +3764,17 @@ drawable notification_template_icon_bg
 drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
+drawable spring_dot_background
+drawable spring_dot_stroke_background
 drawable test_level_drawable
 drawable tooltip_frame_dark
 drawable tooltip_frame_light
+drawable worm_dot_background
+drawable worm_dot_stroke_background
+font sfpro
+font sfprobold
+font sfprolight
+font sfpromedium
 id ALT
 id BOTTOM_END
 id BOTTOM_START
@@ -3769,6 +3843,7 @@ id action_menu_presenter
 id action_mode_bar
 id action_mode_bar_stub
 id action_mode_close_button
+id action_onboardingFragment_to_loginFragment
 id action_splashFragment_to_onboardingFragment
 id action_text
 id actions
@@ -3808,6 +3883,8 @@ id bounce
 id bounceBoth
 id bounceEnd
 id bounceStart
+id btnNextOnboardingFragment
+id btnSkipOnboardingFragment
 id buttonPanel
 id cache_measures
 id callMeasure
@@ -3867,6 +3944,8 @@ id disableIntraAutoTransition
 id disablePostScroll
 id disableScroll
 id disjoint
+id dot
+id dotsIndicator
 id dragAnticlockwise
 id dragClockwise
 id dragDown
@@ -3913,6 +3992,7 @@ id frost
 id fullscreen_header
 id ghost_view
 id ghost_view_holder
+id glide_custom_view_target_tag
 id gone
 id graph
 id graph_wrap
@@ -3934,6 +4014,8 @@ id ifRoom
 id ignore
 id ignoreRequest
 id image
+id imgShadowOnboarding
+id imgTvOnboarding
 id immediateStop
 id included
 id indeterminate
@@ -3955,6 +4037,7 @@ id linear
 id listMode
 id list_item
 id locale
+id loginFragment
 id ltr
 id m3_side_sheet
 id main
@@ -4143,6 +4226,7 @@ id split_action_bar
 id spread
 id spread_inside
 id spring
+id spring_dot
 id square
 id src_atop
 id src_in
@@ -4212,6 +4296,8 @@ id transition_position
 id transition_scene_layoutid_cache
 id transition_transform
 id triangle
+id tvDescriptionOnboarding
+id tvTitleOnboarding
 id unchecked
 id uniform
 id unlabeled
@@ -4219,6 +4305,7 @@ id up
 id useLogo
 id vertical
 id vertical_only
+id viewPager2OnboardingFragment
 id view_offset_helper
 id view_transition
 id view_tree_disjoint_parent
@@ -4232,6 +4319,7 @@ id west
 id withText
 id with_icon
 id withinBounds
+id worm_dot
 id wrap
 id wrap_content
 id wrap_content_constrained
@@ -4372,10 +4460,13 @@ layout design_navigation_menu
 layout design_navigation_menu_item
 layout design_text_input_end_icon
 layout design_text_input_start_icon
+layout dot_layout
+layout fragment_login
 layout fragment_onboarding
 layout fragment_splash
 layout ime_base_split_test_activity
 layout ime_secondary_split_test_activity
+layout item_viewpager_onboarding
 layout m3_alert_dialog
 layout m3_alert_dialog_actions
 layout m3_alert_dialog_title
@@ -4438,7 +4529,9 @@ layout notification_template_part_time
 layout select_dialog_item_material
 layout select_dialog_multichoice_material
 layout select_dialog_singlechoice_material
+layout spring_dot_layout
 layout support_simple_spinner_dropdown_item
+layout worm_dot_layout
 mipmap ic_launcher
 mipmap ic_launcher_round
 navigation nav_graph
@@ -5903,6 +5996,7 @@ styleable CoordinatorLayout_Layout android_layout_gravity layout_anchor layout_a
 styleable CustomAttribute attributeName customBoolean customColorDrawableValue customColorValue customDimension customFloatValue customIntegerValue customPixelDimension customReference customStringValue methodName
 styleable DialogFragmentNavigator android_name
 styleable DockedToolbar backgroundTint paddingBottomSystemWindowInsets paddingTopSystemWindowInsets
+styleable DotsIndicator dotsClickable dotsColor dotsCornerRadius dotsElevation dotsSize dotsSpacing dotsWidthFactor progressMode selectedDotColor
 styleable DrawerArrowToggle arrowHeadLength arrowShaftLength barLength color drawableSize gapBetweenBars spinBars thickness
 styleable DrawerLayout elevation
 styleable ExtendedFloatingActionButton collapsedSize elevation extendMotionSpec extendStrategy hideMotionSpec showMotionSpec shrinkMotionSpec
@@ -6002,6 +6096,7 @@ styleable Spinner android_entries android_popupBackground android_prompt android
 styleable SplitPairFilter primaryActivityName secondaryActivityAction secondaryActivityName
 styleable SplitPairRule clearTop finishPrimaryWithSecondary finishSecondaryWithPrimary splitLayoutDirection splitMinSmallestWidth splitMinWidth splitRatio
 styleable SplitPlaceholderRule placeholderActivityName splitLayoutDirection splitMinSmallestWidth splitMinWidth splitRatio
+styleable SpringDotsIndicator dampingRatio dotsClickable dotsColor dotsCornerRadius dotsSize dotsSpacing dotsStrokeColor dotsStrokeWidth stiffness
 styleable State android_id constraints
 styleable StateListDrawable android_dither android_visible android_variablePadding android_constantSize android_enterFadeDuration android_exitFadeDuration
 styleable StateListDrawableItem android_drawable
@@ -6026,6 +6121,7 @@ styleable ViewBackgroundHelper android_background backgroundTint backgroundTintM
 styleable ViewPager2 android_orientation
 styleable ViewStubCompat android_id android_layout android_inflatedId
 styleable ViewTransition android_id SharedValue SharedValueId clearsTag duration ifTagNotSet ifTagSet motionInterpolator motionTarget onStateTransition pathMotionArc setsTag transitionDisable upDuration viewTransitionMode
+styleable WormDotsIndicator dotsClickable dotsColor dotsCornerRadius dotsSize dotsSpacing dotsStrokeColor dotsStrokeWidth
 styleable include constraintSet
 xml backup_rules
 xml data_extraction_rules

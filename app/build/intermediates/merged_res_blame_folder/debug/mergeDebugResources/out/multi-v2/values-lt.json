@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.emsiteam.ozinshe.app-mergeDebugResources-49:/values-lt/values-lt.xml",
+            "outputFile": "com.emsiteam.ozinshe.app-mergeDebugResources-51:/values-lt/values-lt.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Admin\\.gradle\\caches\\8.10.2\\transforms\\542085679a80a2d576652d658f48a902\\transformed\\material-1.13.0\\res\\values-lt\\values-lt.xml",

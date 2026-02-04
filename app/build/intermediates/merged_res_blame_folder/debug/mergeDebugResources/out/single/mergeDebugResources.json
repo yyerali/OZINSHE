@@ -1,94 +1,146 @@
 [
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-mdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\layout_fragment_splash.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\layout\\fragment_splash.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_image_onboarding_2.jpg.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\image_onboarding_2.jpg"
     },
     {
-        "merged": "com.emsiteam.ozinshe.app-debug-51:/layout_activity_main.xml.flat",
-        "source": "com.emsiteam.ozinshe.app-main-53:/layout/activity_main.xml"
+        "merged": "com.emsiteam.ozinshe.app-debug-53:/navigation_nav_graph.xml.flat",
+        "source": "com.emsiteam.ozinshe.app-main-55:/navigation/nav_graph.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\drawable_ic_splash.png.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\drawable\\ic_splash.png"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\layout\\fragment_login.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\drawable\\ic_launcher_background.xml"
+        "merged": "com.emsiteam.ozinshe.app-debug-53:/layout_item_viewpager_onboarding.xml.flat",
+        "source": "com.emsiteam.ozinshe.app-main-55:/layout/item_viewpager_onboarding.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-mdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-hdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\xml\\backup_rules.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-xhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-hdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-xhdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\navigation_nav_graph.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\navigation\\nav_graph.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\font_sfpromedium.otf.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\font\\sfpromedium.otf"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_ic_shadow_onboarding.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\ic_shadow_onboarding.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\drawable_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\drawable\\ic_launcher_foreground.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\layout\\activity_main.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\navigation\\nav_graph.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\drawable_ic_logo.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\drawable\\ic_logo.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\font_sfprolight.otf.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\font\\sfprolight.otf"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-xxxhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_image_onboarding_3.jpg.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\image_onboarding_3.jpg"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-xxhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-xxhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-mdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-hdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\font_sfprobold.otf.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\font\\sfprobold.otf"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-xhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\xml_data_extraction_rules.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\xml\\data_extraction_rules.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\ic_launcher_background.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_image_onboarding_1.jpg.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\image_onboarding_1.jpg"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\layout_fragment_onboarding.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\layout\\fragment_onboarding.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-xxxhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\xml_backup_rules.xml.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\xml\\backup_rules.xml"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\layout\\activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-51:\\mipmap-mdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-53:\\mipmap-mdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\layout_fragment_splash.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\layout\\fragment_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_background_button_12dp_circle.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\background_button_12dp_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\layout_item_viewpager_onboarding.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\layout\\item_viewpager_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_ic_logo.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\ic_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\font_sfpro.ttf.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\font\\sfpro.ttf"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_ic_splash.png.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\ic_splash.png"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\drawable_backgorund_button_8dp_circle.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\drawable\\backgorund_button_8dp_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\layout_fragment_onboarding.xml.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\layout\\fragment_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-debug-53:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.10.2\\com.emsiteam.ozinshe.app-main-55:\\mipmap-xxhdpi\\ic_launcher_round.webp"
     }
 ]

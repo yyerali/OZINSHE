@@ -1,12 +1,9 @@
-package com.emsiteam.ozinshe
+package com.emsiteam.ozinshe.presentation
 
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import androidx.navigation.findNavController
 import androidx.navigation.fragment.NavHostFragment
+import com.emsiteam.ozinshe.R
 import com.emsiteam.ozinshe.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {

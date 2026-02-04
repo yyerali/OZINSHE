@@ -28,7 +28,7 @@
         android:testOnly="true"
         android:theme="@style/Theme.OZINSHE" >
         <activity
-            android:name="com.emsiteam.ozinshe.MainActivity"
+            android:name="com.emsiteam.ozinshe.presentation.MainActivity"
             android:exported="true" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

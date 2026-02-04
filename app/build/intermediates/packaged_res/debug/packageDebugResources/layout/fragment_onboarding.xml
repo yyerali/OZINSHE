@@ -3,12 +3,65 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".OnboardingFragment">
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".presentation.onboarding.OnboardingFragment"
+    android:background="@color/black">
 
     <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <androidx.viewpager2.widget.ViewPager2
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:text="Onboarding" />
+        android:id="@+id/viewPager2OnboardingFragment"
+        />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSkipOnboardingFragment"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="60dp"
+        android:layout_marginEnd="16dp"
+        android:text="Өткізу"
+        android:textAllCaps="false"
+        android:textSize="12dp"
+        android:fontFamily="@font/sfpromedium"
+        android:gravity="center"
 
+        android:background="@drawable/backgorund_button_8dp_circle">
+
+    </androidx.appcompat.widget.AppCompatButton>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center"
+        android:orientation="vertical">
+        <com.tbuonomo.viewpagerdotsindicator.DotsIndicator
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center"
+            android:id="@+id/dotsIndicator"
+            app:dotsSize="7dp"
+            app:dotsColor="@color/grey_300"
+            app:dotsSpacing="4dp"
+            app:dotsWidthFactor="2.5"
+            app:selectedDotColor="@color/primary_300"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnNextOnboardingFragment"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="38dp"
+            android:layout_marginHorizontal="24dp"
+            android:background="@drawable/background_button_12dp_circle"
+            android:text="Әрі қарай"
+            android:textAllCaps="false"
+            android:textSize="16dp"
+            android:fontFamily="@font/sfprobold"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/primary_500"
+            android:textColor="@color/white"/>
+
+
+    </LinearLayout>
 </FrameLayout>

@@ -7,17 +7,41 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.widget.AppCompatButton;
 import androidx.viewbinding.ViewBinding;
+import androidx.viewbinding.ViewBindings;
+import androidx.viewpager2.widget.ViewPager2;
 import com.emsiteam.ozinshe.R;
+import com.tbuonomo.viewpagerdotsindicator.DotsIndicator;
 import java.lang.NullPointerException;
 import java.lang.Override;
+import java.lang.String;
 
 public final class FragmentOnboardingBinding implements ViewBinding {
   @NonNull
   private final FrameLayout rootView;
 
-  private FragmentOnboardingBinding(@NonNull FrameLayout rootView) {
+  @NonNull
+  public final AppCompatButton btnNextOnboardingFragment;
+
+  @NonNull
+  public final AppCompatButton btnSkipOnboardingFragment;
+
+  @NonNull
+  public final DotsIndicator dotsIndicator;
+
+  @NonNull
+  public final ViewPager2 viewPager2OnboardingFragment;
+
+  private FragmentOnboardingBinding(@NonNull FrameLayout rootView,
+      @NonNull AppCompatButton btnNextOnboardingFragment,
+      @NonNull AppCompatButton btnSkipOnboardingFragment, @NonNull DotsIndicator dotsIndicator,
+      @NonNull ViewPager2 viewPager2OnboardingFragment) {
     this.rootView = rootView;
+    this.btnNextOnboardingFragment = btnNextOnboardingFragment;
+    this.btnSkipOnboardingFragment = btnSkipOnboardingFragment;
+    this.dotsIndicator = dotsIndicator;
+    this.viewPager2OnboardingFragment = viewPager2OnboardingFragment;
   }
 
   @Override
@@ -43,10 +67,38 @@ public final class FragmentOnboardingBinding implements ViewBinding {
 
   @NonNull
   public static FragmentOnboardingBinding bind(@NonNull View rootView) {
-    if (rootView == null) {
-      throw new NullPointerException("rootView");
-    }
+    // The body of this method is generated in a way you would not otherwise write.
+    // This is done to optimize the compiled bytecode for size and performance.
+    int id;
+    missingId: {
+      id = R.id.btnNextOnboardingFragment;
+      AppCompatButton btnNextOnboardingFragment = ViewBindings.findChildViewById(rootView, id);
+      if (btnNextOnboardingFragment == null) {
+        break missingId;
+      }
 
-    return new FragmentOnboardingBinding((FrameLayout) rootView);
+      id = R.id.btnSkipOnboardingFragment;
+      AppCompatButton btnSkipOnboardingFragment = ViewBindings.findChildViewById(rootView, id);
+      if (btnSkipOnboardingFragment == null) {
+        break missingId;
+      }
+
+      id = R.id.dotsIndicator;
+      DotsIndicator dotsIndicator = ViewBindings.findChildViewById(rootView, id);
+      if (dotsIndicator == null) {
+        break missingId;
+      }
+
+      id = R.id.viewPager2OnboardingFragment;
+      ViewPager2 viewPager2OnboardingFragment = ViewBindings.findChildViewById(rootView, id);
+      if (viewPager2OnboardingFragment == null) {
+        break missingId;
+      }
+
+      return new FragmentOnboardingBinding((FrameLayout) rootView, btnNextOnboardingFragment,
+          btnSkipOnboardingFragment, dotsIndicator, viewPager2OnboardingFragment);
+    }
+    String missingId = rootView.getResources().getResourceName(id);
+    throw new NullPointerException("Missing required view with ID: ".concat(missingId));
   }
 }

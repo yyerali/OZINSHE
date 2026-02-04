@@ -9,22 +9,22 @@
 9        android:targetSdkVersion="35" />
 10
 11    <permission
-11-->[androidx.core:core:1.17.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\41fd82a02b0fedd371a065bfd1db8b0e\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+11-->[androidx.core:core:1.16.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\b63779c32ffa6804bf1fd36735aa1bb5\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
 12        android:name="com.emsiteam.ozinshe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-12-->[androidx.core:core:1.17.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\41fd82a02b0fedd371a065bfd1db8b0e\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+12-->[androidx.core:core:1.16.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\b63779c32ffa6804bf1fd36735aa1bb5\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
 13        android:protectionLevel="signature" />
-13-->[androidx.core:core:1.17.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\41fd82a02b0fedd371a065bfd1db8b0e\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+13-->[androidx.core:core:1.16.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\b63779c32ffa6804bf1fd36735aa1bb5\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
 14
 15    <uses-permission android:name="com.emsiteam.ozinshe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-15-->[androidx.core:core:1.17.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\41fd82a02b0fedd371a065bfd1db8b0e\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
-15-->[androidx.core:core:1.17.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\41fd82a02b0fedd371a065bfd1db8b0e\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+15-->[androidx.core:core:1.16.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\b63779c32ffa6804bf1fd36735aa1bb5\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.16.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\b63779c32ffa6804bf1fd36735aa1bb5\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
 16
 17    <application
 17-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:5:5-24:19
 18        android:allowBackup="true"
 18-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:6:9-35
 19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-19-->[androidx.core:core:1.17.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\41fd82a02b0fedd371a065bfd1db8b0e\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+19-->[androidx.core:core:1.16.0] C:\Users\Admin\.gradle\caches\8.10.2\transforms\b63779c32ffa6804bf1fd36735aa1bb5\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
 20        android:dataExtractionRules="@xml/data_extraction_rules"
 20-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:7:9-65
 21        android:debuggable="true"
@@ -44,8 +44,8 @@
 29-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:13:9-45
 30        <activity
 30-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:15:9-23:20
-31            android:name="com.emsiteam.ozinshe.MainActivity"
-31-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:16:13-41
+31            android:name="com.emsiteam.ozinshe.presentation.MainActivity"
+31-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:16:13-54
 32            android:exported="true" >
 32-->C:\Users\Admin\AndroidStudioProjects\OZINSHE2\app\src\main\AndroidManifest.xml:17:13-36
 33            <intent-filter>
